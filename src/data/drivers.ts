@@ -1,0 +1,16 @@
+import type {Driver} from '../types';
+export const DRIVERS:Driver[]=[
+{id:'d01',name:'Kira Sato',number:7,nationality:'Japan',team:'PulseWorks',color:'#FF1801',accent:'#FFD1CC',speed:94,cornering:91,experience:88,aggression:76,overall:90,bio:'Precision specialist who brakes later than anyone else on the grid.',style:'Smooth apex hunter'},
+{id:'d02',name:'Mateo Rossi',number:23,nationality:'Italy',team:'Scuderia Veloce',color:'#E10600',accent:'#FFD6D0',speed:90,cornering:93,experience:92,aggression:70,overall:89,bio:'Third-generation racer raised on Monza’s cathedral straights.',style:'Balletic qualifier'},
+{id:'d03',name:'Amara Okafor',number:14,nationality:'Nigeria',team:'Nova GP',color:'#00E5FF',accent:'#C6F7FF',speed:92,cornering:88,experience:84,aggression:83,overall:88,bio:'Fearless overtaker with a street-circuit reflex for chaos.',style:'Bold opportunist'},
+{id:'d04',name:'Jonas Lindqvist',number:31,nationality:'Sweden',team:'NordAxis',color:'#2E7CF6',accent:'#CFE3FF',speed:86,cornering:95,experience:90,aggression:62,overall:87,bio:'Metronome of the midfield. Rarely puts a wheel wrong.',style:'Metronome'},
+{id:'d05',name:'Léa Moreau',number:42,nationality:'France',team:'PulseWorks',color:'#FF2E88',accent:'#FFD1E5',speed:89,cornering:90,experience:78,aggression:81,overall:86,bio:'Rain-master who turned a wet Paul Ricard test into legend.',style:'Rain dancer'},
+{id:'d06',name:'Diego Fuentes',number:9,nationality:'Spain',team:'Solar GP',color:'#FFB800',accent:'#FFEEC2',speed:93,cornering:85,experience:82,aggression:91,overall:87,bio:'Late-braking gambler. Wins or bins — never finishes fifth.',style:'High-risk attacker'},
+{id:'d07',name:'Priya Nair',number:55,nationality:'India',team:'Nova GP',color:'#00E676',accent:'#C9F7DF',speed:87,cornering:92,experience:79,aggression:68,overall:85,bio:'Engineer-driver who reads tyre wear like sheet music.',style:'Strategic thinker'},
+{id:'d08',name:'Tomasz Nowak',number:18,nationality:'Poland',team:'NordAxis',color:'#7C4DFF',accent:'#DED4FF',speed:85,cornering:89,experience:94,aggression:64,overall:85,bio:'Veteran of 200+ starts. Cold-blooded in wheel-to-wheel duels.',style:'Veteran tactician'},
+{id:'d09',name:'Sofia Almeida',number:27,nationality:'Brazil',team:'Solar GP',color:'#00C853',accent:'#C8F5D9',speed:91,cornering:87,experience:76,aggression:85,overall:85,bio:'Home-hero energy with qualifying laps that silence home crowds.',style:'Crowd igniter'},
+{id:'d10',name:'Haruto Tanaka',number:3,nationality:'Japan',team:'Scuderia Veloce',color:'#FF6D00',accent:'#FFE0C2',speed:95,cornering:84,experience:72,aggression:88,overall:85,bio:'Top-speed monster. Straight-line rocket on fast circuits.',style:'Speed merchant'},
+{id:'d11',name:'Elena Petrova',number:66,nationality:'Austria',team:'Alpen Racing',color:'#00B0FF',accent:'#C8ECFF',speed:84,cornering:94,experience:87,aggression:66,overall:84,bio:'Spa specialist. Eau Rouge taken flat when others lift.',style:'Mountain precision'},
+{id:'d12',name:'Marcus Webb',number:11,nationality:'United Kingdom',team:'Alpen Racing',color:'#F5F7FA',accent:'#E3E7EE',speed:88,cornering:86,experience:81,aggression:79,overall:84,bio:'Silverstone local who treats every home lap like a final.',style:'Home favourite'},
+];
+export const TEAMS=[...new Set(DRIVERS.map(d=>d.team))];

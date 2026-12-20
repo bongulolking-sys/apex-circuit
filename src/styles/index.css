@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--race:#FF1801;--cyan:#00E5FF}
+html{scroll-behavior:smooth}
+body{background:#0B0D10;color:#F5F7FA;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.carbon{background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px),radial-gradient(rgba(0,0,0,.5) 1px,transparent 1px);background-size:8px 8px;background-position:0 0,4px 4px}
+.checker{background-image:repeating-conic-gradient(#F5F7FA 0% 25%,#0B0D10 0% 50%);background-size:18px 18px}
+.clip-tag{clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.clip-btn{clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+:focus-visible{outline:3px solid #00E5FF;outline-offset:2px}
+input[type=range]{accent-color:#FF1801}
+.speedbar{transition:width .15s linear}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-thumb{background:#2a303d;border-radius:99px}::-webkit-scrollbar-track{background:#0B0D10}
